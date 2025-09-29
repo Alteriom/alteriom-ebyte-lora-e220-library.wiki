@@ -1,18 +1,51 @@
-# Alteriom EByte LoRa E220 Series Library Wiki
+# Welcome to the Alteriom EByte LoRa E220 Wiki! 🚀
 
-Welcome to the official wiki for the Alteriom EByte LoRa E220 Series Library!
+## 📚 **[VISIT OUR MODERN DOCUMENTATION →](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/)**
 
-This wiki is automatically updated with each release and provides comprehensive documentation for the library.
+**Our main documentation features:**
+- 📱 **Mobile-friendly responsive design** - Perfect on all devices
+- 🔍 **Live search functionality** - Find what you need instantly  
+- 💻 **Copy-paste Arduino examples** - Ready-to-use code
+- 🎯 **Platform-specific guides** - Tailored for your hardware
+- ⚡ **5-minute quick start** - Get running fast
 
-## Navigation
+---
 
-- [API Reference](API-Reference) - Complete library API documentation
-- [Examples](Examples) - Code examples and usage patterns
-- [Installation](Installation) - Installation guide for all platforms
-- [Complete Documentation](Complete-Documentation) - Full documentation
-- [Deployment Guide](Deployment-Guide) - Deployment and configuration
-- [Contributing](Contributing) - Development and contribution guidelines
-- [Changelog](Changelog) - Version history and changes
+## 🤝 Community Contributions
+
+This wiki contains **community-driven content** that supplements our main documentation:
+
+### 📋 Wiki Sections
+
+- **[Community Guides](Community-Guides)** - User-contributed tutorials and tips
+- **[Project Showcase](Project-Showcase)** - Real-world implementations  
+- **[Community FAQ](Community-FAQ)** - Community Q&A
+- **[Hardware Variants](Hardware-Variants)** - Different E220 module variations
+- **[Regional Setup](Regional-Setup)** - Country-specific configuration guides
+
+### 🚀 Quick Links to Main Documentation
+
+| Resource | Description | Link |
+|----------|-------------|------|
+| 🏠 **Main Docs** | Modern documentation site | **[📚 Live Documentation](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/)** |
+| ⚡ **Quick Start** | 5-minute setup guide | **[🚀 Quick Start](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/quickstart)** |
+| 📖 **API Reference** | Complete method reference | **[🔧 API Docs](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/api-reference)** |
+| 💻 **Examples** | Working Arduino code | **[📋 Examples](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/examples)** |
+| ⚙️ **Configuration** | Device setup guide | **[🔧 Configuration](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/configuration)** |
+
+---
+
+## 📚 Legacy Wiki Pages (Archived)
+
+The following pages contain older documentation that has been replaced by our modern documentation system:
+
+- [API Reference](API-Reference) - **→ Use [Modern API Docs](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/api-reference) instead**
+- [Examples](Examples) - **→ Use [Interactive Examples](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/examples) instead**
+- [Installation](Installation) - **→ Use [Quick Start Guide](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/quickstart) instead**
+- [Complete Documentation](Complete-Documentation) - **→ Use [Live Documentation](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/) instead**
+- [Deployment Guide](Deployment-Guide) - Available for reference
+- [Contributing](Contributing) - **→ Use [Modern Contributing Guide](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/contributing) instead**
+- [Changelog](Changelog) - **→ Use [Live Changelog](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/CHANGELOG) instead**
 
 ## Quick Links
 
