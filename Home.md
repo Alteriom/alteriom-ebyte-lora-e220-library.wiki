@@ -1,48 +1,57 @@
-# Alteriom EByte LoRa E220 Documentation
+# Alteriom EByte LoRa E220 Series Library Wiki
 
-Welcome to the comprehensive documentation for the Alteriom EByte LoRa E220 Series Library.
+Welcome to the official wiki for the Alteriom EByte LoRa E220 Series Library!
 
-## 📚 Documentation Structure
+This wiki is automatically updated with each release and provides comprehensive documentation for the library.
 
-### Getting Started
-- **[Quick Start Guide](../README.md)** - Main README with installation and basic usage
-- **[Examples](../examples/)** - Complete example sketches and tutorials
+## Navigation
 
-### Technical Documentation
-- **[Original Documentation](original-documentation.md)** - Complete technical reference from original author
-- **[API Reference](api-reference.md)** - Detailed API documentation
-- **[Hardware Guide](hardware-guide.md)** - Wiring diagrams and hardware setup
+- [API Reference](API-Reference) - Complete library API documentation
+- [Examples](Examples) - Code examples and usage patterns
+- [Installation](Installation) - Installation guide for all platforms
+- [Complete Documentation](Complete-Documentation) - Full documentation
+- [Deployment Guide](Deployment-Guide) - Deployment and configuration
+- [Contributing](Contributing) - Development and contribution guidelines
+- [Changelog](Changelog) - Version history and changes
 
-### Development
-- **[Contributing Guidelines](CONTRIBUTING.md)** - How to contribute to the project
-- **[Deployment Guide](DEPLOYMENT_GUIDE.md)** - Release and publishing procedures
-- **[Changelog](CHANGELOG.md)** - Version history and changes
+## Quick Links
 
-### Platform Specific
-- **[Arduino Setup](arduino-setup.md)** - Arduino IDE and library manager setup
-- **[PlatformIO Setup](platformio-setup.md)** - PlatformIO configuration and usage
-- **[ESP32 Guide](esp32-guide.md)** - ESP32 specific configurations
-- **[ESP8266 Guide](esp8266-guide.md)** - ESP8266 specific configurations
+- **Repository**: https://github.com/Alteriom/EByte_LoRa_E220_Series_Library
+- **Arduino Library Manager**: Search "Alteriom_EByte_LoRa_E220"
+- **NPM Package**: npm install alteriom-ebyte-lora-e220
+- **Issues**: https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/issues
+- **Releases**: https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/releases
 
-## 🔗 Quick Links
+## About This Library
 
-- **[GitHub Repository](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library)**
-- **[GitHub Releases](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/releases)**
-- **[NPM Package](https://www.npmjs.com/package/alteriom-ebyte-lora-e220)**
-- **[Issues & Support](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/issues)**
+This library provides comprehensive support for EByte LoRa E220 LLCC68 devices with:
 
-## 📖 Wiki
+- **Long Range**: 5-10km communication range
+- **Multi-platform**: Arduino, ESP32, ESP8266, STM32, Raspberry Pi Pico
+- **Easy Integration**: Arduino Library Manager and NPM package available
+- **Automated CI/CD**: Continuous integration and automated releases
+- **Comprehensive Examples**: Ready-to-use code for all features
 
-The GitHub Wiki contains additional documentation and community contributions:
-- **[Visit the Wiki](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/wiki)**
+## Getting Started
 
-## 🆘 Getting Help
+1. **Install the library**: See [Installation](Installation) guide
+2. **Check examples**: Browse [Examples](Examples) for your use case
+3. **API reference**: Refer to [API Reference](API-Reference) for detailed documentation
+4. **Need help?**: Open an [issue](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/issues)
 
-1. **Check the [Examples](../examples/)** - Most common use cases are covered
-2. **Read the [Original Documentation](original-documentation.md)** - Comprehensive technical details
-3. **Search [GitHub Issues](https://github.com/Alteriom/EByte_LoRa_E220_Series_Library/issues)** - Your question might already be answered
-4. **Create a new issue** - If you can't find the answer
+## Hardware Support
 
-## 🤝 Contributing
+### Supported E220 Modules
+- E220-400T22D (22dBm, 433MHz)
+- E220-400T30D (30dBm, 433MHz) 
+- E220-900T22D (22dBm, 915MHz)
+- E220-900T30D (30dBm, 915MHz)
+- All E220 series with LLCC68 chipset
 
-We welcome contributions to the documentation! Please read our [Contributing Guidelines](CONTRIBUTING.md) and help us improve the docs.
+### Supported Platforms
+- Arduino Uno/Nano/Pro Mini
+- ESP32 (all variants)
+- ESP8266 (NodeMCU, Wemos D1, etc.)
+- STM32 (Blue Pill, etc.)
+- Raspberry Pi Pico
+- SAMD21 (Arduino Zero, etc.)
