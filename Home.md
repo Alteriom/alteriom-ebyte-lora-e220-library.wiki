@@ -1,5 +1,7 @@
 # Welcome to the Alteriom EByte LoRa E220 Wiki! 🚀
 
+> 💡 **Note**: For complete documentation and getting started guides, visit our **[📚 Modern Documentation Site](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/)**
+
 ## 📚 **[VISIT OUR MODERN DOCUMENTATION →](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/)**
 
 **Our main documentation features:**
@@ -17,8 +19,7 @@ This wiki contains **community-driven content** that supplements our main docume
 
 ### 📋 Wiki Sections
 
-- **[Community Guides](Community-Guides)** - User-contributed tutorials and tips
-- **[Project Showcase](Project-Showcase)** - Real-world implementations  
+- **[Community Guides](Community-Guides)** - User-contributed tutorials and tips  
 - **[Community FAQ](Community-FAQ)** - Community Q&A
 - **[Hardware Variants](Hardware-Variants)** - Different E220 module variations
 - **[Regional Setup](Regional-Setup)** - Country-specific configuration guides
@@ -30,7 +31,8 @@ This wiki contains **community-driven content** that supplements our main docume
 | 🏠 **Main Docs** | Modern documentation site | **[📚 Live Documentation](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/)** |
 | ⚡ **Quick Start** | 5-minute setup guide | **[🚀 Quick Start](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/quickstart)** |
 | 📖 **API Reference** | Complete method reference | **[🔧 API Docs](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/api-reference)** |
-| 💻 **Examples** | Working Arduino code | **[📋 Examples](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/examples)** |
+| � **Doxygen API** | Detailed technical API docs | **[🔬 Doxygen API](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/doxygen-api)** |
+| �💻 **Examples** | Working Arduino code | **[📋 Examples](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/examples)** |
 | ⚙️ **Configuration** | Device setup guide | **[🔧 Configuration](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/configuration)** |
 
 ---
