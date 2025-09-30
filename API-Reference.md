@@ -1,10 +1,5 @@
 # API Reference
 
-> ## 🔬 **[NEW: Enhanced Doxygen API Documentation →](https://alteriom.github.io/EByte_LoRa_E220_Series_Library/doxygen-api)**
-> **Comprehensive API documentation extracted from source code with detailed parameter descriptions, return values, and usage examples.**
-
----
-
 This page contains the complete API reference for the Alteriom EByte LoRa E220 Library.
 
 ## Core Classes
